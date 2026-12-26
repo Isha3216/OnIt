@@ -3,7 +3,7 @@ An AI-powered personal workspace that turns natural-language commands into real 
 
 ## Tech Stack
 
--**Frontend:** React, Tailwind CSS
+- **Frontend:** React, Tailwind CSS
 - **Backend:** FastAPI (Python)
 - **Database:** MongoDB
 - **AI Layer:** Gemini API (Function Calling)
